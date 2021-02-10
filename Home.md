@@ -2,9 +2,9 @@ Bienvenido a la wiki de `karasu`, esta wiki te permitirá saber como usar la lib
 
 ## Componentes
 
-Botones
-Collapse
-Tabs
+- [Button](https://github.com/Karasu-themes/karasu/wiki/Button)
+- [Collapse](https://github.com/Karasu-themes/karasu/wiki/Collapse)
+- Tabs
 
 ## Layout (Estructura)
 
