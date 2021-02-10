@@ -1,6 +1,6 @@
 # Botones
 
-> Los botones nos permiten declarar acciones que puede llevar a cabo el usuario, úsalos para decirle al usuario que hacer.
+> Úsalos para decirle al usuario que acción debe tomar.
 
 ## Estructura
 
@@ -16,10 +16,20 @@
 
 ## Iconos
 
-Para agregar un icono simplemente agregue un elemento `<i>` o `<span>` dentro del contenedor que incluya la clase `.btn`
+Para agregar un icono simplemente agregue un elemento `<i>` o `<span>` con la clase `btn-icon` dentro del contenedor que incluya la clase `.btn`
 
 ```html
-<a href="#urlHere" class="btn"><i class="fa fa-chevron-down"></i>Botón</a>
+<a href="#urlHere" class="btn"><i class="fa fa-chevron-down btn-icon"></i>Botón</a>
+```
+
+> puede usar un set de iconos como FontAwesome, material designs o similar.
+
+### Usar solo iconos
+
+Se puede dar el caso que solo necesitemos usar únicamente un icono sin texto, para esos casos, agregue la clase `is-only-icon` al contenedor que contiene la clase `btn`.
+
+```html
+<a href="#urlHere" class="btn"><i class="fab fa-github btn-icon"></i></a>
 ```
 
 ## Espaciado
