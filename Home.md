@@ -9,3 +9,8 @@ Bienvenido a la wiki de `karasu`, esta wiki te permitirá saber como usar la lib
 ## Layout (Estructura)
 
 ## Ayudas (utilities)
+
+
+***
+_La wiki aqui presente es temporal y no representa la manera en como se quiere mostrar la documentación, tomara solo como una guía rápida de como_
+_usar cada elemento._
