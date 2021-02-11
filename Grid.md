@@ -3,7 +3,7 @@ Crea layout en poco tiempo.
 
 ## Medidas
 
-`karasu.layout` cuenta con 5 medidas que nos proporcionaran un layout pensado en **mobile-first**.
+`layout.grid` cuenta con 5 medidas que nos proporcionaran un layout pensado en **mobile-first**.
 
 | Clase | medida |
 | ------------- | ------------- |
@@ -18,7 +18,7 @@ Crea layout en poco tiempo.
 
 ## Filas
 
-`karasu.layout` no cuenta con una clase especifica para ordenar por filas cada columna. Se recomienda utilizar `karasu.utils` o bien agregar una propia.
+`layout.grid` no cuenta con una clase especifica para ordenar por filas cada columna. Se recomienda utilizar `karasu.utils` o bien agregar una propia.
 
 ```html
 <div class="flex wrap">
