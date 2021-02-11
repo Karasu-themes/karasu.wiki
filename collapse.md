@@ -42,7 +42,7 @@ El componente `collapse` cuenta con un modo acordeón básico que podemos activa
 
 Para poder activar el funcionamiento de este componente, debemos agregar el modulo `karasu.component` o `karasu`.
 
-```
+```html
 <script src="../dest/js/karasu.component.js"></script>
 <!-- or -->
 <script src="../dest/js/karasu.js"></script>
