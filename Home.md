@@ -1,5 +1,7 @@
 Bienvenido a la wiki de `karasu`, esta wiki te permitirá saber como usar la librería.
 
+> IMPORTANTE: la versión de la wiki está desactualizada. Pronto se actualizará
+
 ## Componentes
 
 - [Button](https://github.com/Karasu-themes/karasu/wiki/Button)
